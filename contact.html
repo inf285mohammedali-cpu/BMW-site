@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact the BMW Group: send a message, find the address.">
+  <title>Contact | BMW Group</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><img src="images/logo.svg" alt="BMW Group logo"></a>
+      <nav aria-label="Main navigation">
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList">Menu</button>
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Contact us</h1>
+        <p>Send us a message or use the details below.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container two-col">
+        <form id="contactForm" class="reveal" novalidate>
+          <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+            <p class="error" id="nameError"></p>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            <p class="error" id="emailError"></p>
+          </div>
+          <div>
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject">
+            <p class="error" id="subjectError"></p>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+            <p class="error" id="messageError"></p>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p class="success hidden" id="success" role="status">Thank you. Your message has been sent.</p>
+        </form>
+
+        <div>
+          <h2>BMW Group headquarters</h2>
+          <address>
+            Bayerische Motoren Werke AG<br>
+            Petuelring 130<br>
+            80788 Munich, Germany<br>
+            Website: <a href="https://www.bmwgroup.com">www.bmwgroup.com</a>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 BMW Group student project. Content based on the public BMW Group website.</p>
+      <p><a href="https://www.bmwgroup.com">bmwgroup.com</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
