@@ -92,3 +92,5 @@ address{font-style:normal}
   .js .reveal{opacity:1;transform:none;transition:none}
   .card,.btn,.gallery img{transition:none}
 }
+/* صور كروت العلامات */
+.card-img{width:100%;aspect-ratio:5/3;object-fit:cover;margin-bottom:1rem}
